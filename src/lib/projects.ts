@@ -2,11 +2,11 @@ export type Project = {
   id: string;
   name: string;
   codename: string;
-  category: "Cybersecurity" | "AI/Robotics" | "WebXR" | "Web App" | "Creative";
+  category: "Cybersecurity" | "AI/Robotics" | "WebXR" | "Web App" | "Creative" | "Arsenal";
   description: string;
   live?: string;
   repo: string;
-  status: "LIVE" | "CLASSIFIED" | "SIMULATED";
+  status: "LIVE" | "CLASSIFIED" | "SIMULATED" | "ARSENAL";
   color: string;
 };
 
@@ -248,6 +248,188 @@ export const PROJECTS: Project[] = [
     repo: `${GH}/debrajdutta-developer.github.io`,
     status: "SIMULATED",
     color: "#4ade80",
+  },
+  // === Verified live personal deployments ===
+  {
+    id: "birthday-1",
+    name: "Birthday Liquid Canvas",
+    codename: "BDC-16",
+    category: "Creative",
+    description:
+      "Interactive birthday micro-experience with animated canvas, ambient audio cues, and reactive particles.",
+    live: "https://birthday-mu-two-11.vercel.app",
+    repo: `${GH}/Birthday-`,
+    status: "LIVE",
+    color: "#e879f9",
+  },
+  {
+    id: "birthday-3",
+    name: "Birthday Holo Card",
+    codename: "BDC-17",
+    category: "Creative",
+    description:
+      "Holographic greeting micro-app — gradient mesh, parallax letterforms, and motion-tuned reveals.",
+    live: "https://birthday-3-bay.vercel.app",
+    repo: `${GH}/Birthday-3`,
+    status: "LIVE",
+    color: "#22d3ee",
+  },
+  {
+    id: "resume",
+    name: "Ghost Resume Terminal",
+    codename: "RES-18",
+    category: "Web App",
+    description:
+      "Recruiter-facing live resume with embedded telemetry, project links, and CV download endpoint.",
+    live: "https://resume-gold-alpha-89.vercel.app",
+    repo: `${GH}/Resume-`,
+    status: "LIVE",
+    color: "#4ade80",
+  },
+  {
+    id: "summer-hub",
+    name: "Summer Workshop Hub",
+    codename: "SWH-19",
+    category: "Web App",
+    description:
+      "Cohort-aware workshop portal — schedules, registrations, and live module tracking for technical bootcamps.",
+    live: "https://summer-workshop-hub.vercel.app",
+    repo: `${GH}/summer-workshop-hub`,
+    status: "LIVE",
+    color: "#22d3ee",
+  },
+  {
+    id: "workshop-fe",
+    name: "Workshop Frontend Console",
+    codename: "WFC-20",
+    category: "Web App",
+    description:
+      "Operator-grade React console for the workshop platform — module navigation, attendance feed, and admin views.",
+    live: "https://workshop-frontend-eta.vercel.app",
+    repo: `${GH}/workshop-frontend`,
+    status: "LIVE",
+    color: "#e879f9",
+  },
+  // === Live cybersecurity research arsenal (external industry tools wired into daily ops) ===
+  {
+    id: "hibp",
+    name: "HaveIBeenPwned Recon",
+    codename: "HIBP-A1",
+    category: "Arsenal",
+    description:
+      "Breach-exposure lookup integrated into identity-supply-chain audits. Validates whether emails appear in known dumps.",
+    live: "https://haveibeenpwned.com",
+    repo: `${GH}/identity-recon-notes`,
+    status: "ARSENAL",
+    color: "#22d3ee",
+  },
+  {
+    id: "vt",
+    name: "VirusTotal Pivot",
+    codename: "VT-A2",
+    category: "Arsenal",
+    description:
+      "Multi-engine artifact scanner used during incident triage to fingerprint malware, URLs, and IOCs.",
+    live: "https://www.virustotal.com",
+    repo: `${GH}/ioc-pivot-playbook`,
+    status: "ARSENAL",
+    color: "#4ade80",
+  },
+  {
+    id: "shodan",
+    name: "Shodan Attack-Surface Lens",
+    codename: "SHO-A3",
+    category: "Arsenal",
+    description:
+      "Internet-wide scanner used to map external attack surface and exposed services across infrastructure.",
+    live: "https://www.shodan.io",
+    repo: `${GH}/external-attack-surface`,
+    status: "ARSENAL",
+    color: "#e879f9",
+  },
+  {
+    id: "ssllabs",
+    name: "SSL Labs Cipher Audit",
+    codename: "SSL-A4",
+    category: "Arsenal",
+    description:
+      "TLS configuration grader for endpoint hardening reviews — validates cipher suites, HSTS, and cert chains.",
+    live: "https://www.ssllabs.com/ssltest/",
+    repo: `${GH}/tls-hardening-playbook`,
+    status: "ARSENAL",
+    color: "#22d3ee",
+  },
+  {
+    id: "secheaders",
+    name: "Security Headers Audit",
+    codename: "SEC-A5",
+    category: "Arsenal",
+    description:
+      "HTTP response-header grader used in CSP, COOP, and clickjacking hardening reviews across web properties.",
+    live: "https://securityheaders.com",
+    repo: `${GH}/web-hardening-checklist`,
+    status: "ARSENAL",
+    color: "#4ade80",
+  },
+  {
+    id: "crtsh",
+    name: "crt.sh Certificate Recon",
+    codename: "CRT-A6",
+    category: "Arsenal",
+    description:
+      "Certificate transparency search used to enumerate subdomains and discover shadow-IT TLS assets.",
+    live: "https://crt.sh",
+    repo: `${GH}/subdomain-enum-toolkit`,
+    status: "ARSENAL",
+    color: "#e879f9",
+  },
+  {
+    id: "urlscan",
+    name: "URLScan Web Forensics",
+    codename: "URL-A7",
+    category: "Arsenal",
+    description:
+      "Sandboxed URL detonator capturing DOM, redirects, and IOCs — feeds phishing investigations.",
+    live: "https://urlscan.io",
+    repo: `${GH}/phishing-triage-runbook`,
+    status: "ARSENAL",
+    color: "#22d3ee",
+  },
+  {
+    id: "mitre",
+    name: "MITRE ATT&CK Navigator",
+    codename: "ATT-A8",
+    category: "Arsenal",
+    description:
+      "Adversary tactics & techniques matrix mapped against detection coverage and purple-team exercises.",
+    live: "https://attack.mitre.org",
+    repo: `${GH}/attack-coverage-matrix`,
+    status: "ARSENAL",
+    color: "#4ade80",
+  },
+  {
+    id: "exploitdb",
+    name: "Exploit-DB Archive",
+    codename: "EDB-A9",
+    category: "Arsenal",
+    description:
+      "Curated public exploit repository cross-referenced with internal CVE-radar for prioritized patching.",
+    live: "https://www.exploit-db.com",
+    repo: `${GH}/cve-prioritization-engine`,
+    status: "ARSENAL",
+    color: "#e879f9",
+  },
+  {
+    id: "gtfobins",
+    name: "GTFOBins LOLBins Index",
+    codename: "GTF-A10",
+    category: "Arsenal",
+    description:
+      "Living-off-the-land binary index used in privilege-escalation chain analysis on Linux compromise reviews.",
+    live: "https://gtfobins.github.io",
+    repo: `${GH}/linux-privesc-notes`,
+    status: "ARSENAL",
+    color: "#22d3ee",
   },
 ];
 
