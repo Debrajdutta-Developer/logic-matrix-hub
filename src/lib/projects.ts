@@ -433,10 +433,6 @@ export const PROJECTS: Project[] = [
   },
 ];
 
-// Sentinel comment kept above; closing bracket below is original.
-const _ = [
-];
-
 export type GithubRepo = {
   id: number;
   name: string;
