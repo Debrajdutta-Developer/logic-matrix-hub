@@ -3,9 +3,10 @@ import { motion } from "framer-motion";
 import { lazy, Suspense, useEffect, useState } from "react";
 import ProjectGrid from "@/components/ProjectGrid";
 import QuantumConsole from "@/components/QuantumConsole";
-import { Github, Terminal, Shield, Cpu, Network, Fingerprint } from "lucide-react";
+import { Github, Terminal, Shield, Cpu, Network, Fingerprint, FileText, Bot } from "lucide-react";
 
 const Hero3D = lazy(() => import("@/components/Hero3D"));
+const CyberRobot = lazy(() => import("@/components/CyberRobot"));
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -54,9 +55,19 @@ function Index() {
           <nav className="hidden md:flex items-center gap-8 font-mono text-xs tracking-widest text-muted-foreground">
             <a href="#frameworks" className="hover:text-cyber-cyan transition-colors">FRAMEWORKS</a>
             <a href="#projects" className="hover:text-cyber-cyan transition-colors">PROJECTS</a>
+            <a href="#agent" className="hover:text-cyber-cyan transition-colors">AGENT</a>
             <a href="#console" className="hover:text-cyber-cyan transition-colors">CONSOLE</a>
             <a href="#contact" className="hover:text-cyber-cyan transition-colors">CONTACT</a>
           </nav>
+          <a
+            href="/resume.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden sm:inline-flex items-center gap-2 font-mono text-xs px-3 py-1.5 cyber-border rounded-sm text-cyber-green hover:bg-cyber-green/10 transition-colors mr-2"
+          >
+            <FileText className="w-3.5 h-3.5" />
+            RESUME
+          </a>
           <a
             href="https://github.com/Debrajdutta-Developer"
             target="_blank"
@@ -136,6 +147,15 @@ function Index() {
             >
               ◇ LIVE_REPOS
             </a>
+            <a
+              href="/resume.png"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-6 py-3 cyber-border font-mono text-sm tracking-wider text-cyber-green hover:bg-cyber-green/10 transition-colors"
+            >
+              <FileText className="w-4 h-4" />
+              OPEN_RESUME
+            </a>
           </motion.div>
         </div>
 
@@ -209,6 +229,30 @@ function Index() {
         <ProjectGrid />
       </section>
 
+      {/* interactive robot */}
+      <section id="agent" className="relative py-24 px-6 max-w-7xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="mb-8 flex items-end justify-between flex-wrap gap-4"
+        >
+          <div>
+            <div className="font-mono text-[10px] tracking-[0.3em] text-cyber-green mb-2">
+              // 03 :: INTERACTIVE_AGENT
+            </div>
+            <h2 className="font-display text-4xl md:text-5xl font-bold flex items-center gap-3">
+              <Bot className="w-9 h-9 text-cyber-cyan" />
+              Ghost <span className="text-cyber-cyan text-glow">Bot</span>
+            </h2>
+          </div>
+        </motion.div>
+        <Suspense fallback={<div className="cyber-panel h-[420px] rounded-md" />}>
+          <CyberRobot />
+        </Suspense>
+      </section>
+
       {/* live github console */}
       <section id="console" className="relative py-24 px-6 max-w-7xl mx-auto">
         <motion.div
@@ -219,7 +263,7 @@ function Index() {
           className="mb-8"
         >
           <div className="font-mono text-[10px] tracking-[0.3em] text-cyber-green mb-2">
-            // 03 :: REALTIME_TELEMETRY
+            // 04 :: REALTIME_TELEMETRY
           </div>
           <h2 className="font-display text-4xl md:text-5xl font-bold">
             Live <span className="text-cyber-cyan text-glow">Git Stream</span>
@@ -242,6 +286,15 @@ function Index() {
             quantum-safe infrastructure engagements.
           </p>
           <div className="flex flex-wrap gap-4">
+            <a
+              href="/resume.png"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-5 py-3 cyber-border rounded-sm font-mono text-sm text-cyber-green hover:bg-cyber-green/10 transition-colors"
+            >
+              <FileText className="w-4 h-4" />
+              VIEW_RESUME
+            </a>
             <a
               href="https://github.com/Debrajdutta-Developer"
               target="_blank"
