@@ -86,11 +86,11 @@ function Robot({ targetX, targetY, talking }: { targetX: number; targetY: number
           <meshStandardMaterial color="#e879f9" emissive="#e879f9" emissiveIntensity={3} />
         </mesh>
         {/* ear pods */}
-        <mesh position={[-0.75, 0.05, 0]}>
-          <cylinderGeometry args={[0.12, 0.12, 0.15, 16]} rotation={[0, 0, Math.PI / 2]} />
+        <mesh position={[-0.75, 0.05, 0]} rotation={[0, 0, Math.PI / 2]}>
+          <cylinderGeometry args={[0.12, 0.12, 0.15, 16]} />
           <meshStandardMaterial color="#22d3ee" emissive="#22d3ee" emissiveIntensity={1.5} />
         </mesh>
-        <mesh position={[0.75, 0.05, 0]}>
+        <mesh position={[0.75, 0.05, 0]} rotation={[0, 0, Math.PI / 2]}>
           <cylinderGeometry args={[0.12, 0.12, 0.15, 16]} />
           <meshStandardMaterial color="#22d3ee" emissive="#22d3ee" emissiveIntensity={1.5} />
         </mesh>
