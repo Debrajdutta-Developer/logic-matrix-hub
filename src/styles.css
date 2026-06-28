@@ -187,7 +187,7 @@
   position: relative;
   overflow: hidden;
 }
-@utility scanline::after {
+.scanline::after {
   content: "";
   position: absolute;
   inset: 0;
