@@ -1,12 +1,13 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
 import { PROJECTS, type Project } from "@/lib/projects";
-import { ExternalLink, Github, Lock, Radio, Zap } from "lucide-react";
+import { ExternalLink, Github, Lock, Radio, Zap, Crosshair } from "lucide-react";
 
 const statusIcon = {
   LIVE: Radio,
   CLASSIFIED: Lock,
   SIMULATED: Zap,
+  ARSENAL: Crosshair,
 };
 
 function Card({ project, index }: { project: Project; index: number }) {
