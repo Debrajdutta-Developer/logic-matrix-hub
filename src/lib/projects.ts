@@ -2,11 +2,11 @@ export type Project = {
   id: string;
   name: string;
   codename: string;
-  category: "Cybersecurity" | "AI/Robotics" | "WebXR" | "Web App" | "Creative";
+  category: "Cybersecurity" | "AI/Robotics" | "WebXR" | "Web App" | "Creative" | "Arsenal";
   description: string;
   live?: string;
   repo: string;
-  status: "LIVE" | "CLASSIFIED" | "SIMULATED";
+  status: "LIVE" | "CLASSIFIED" | "SIMULATED" | "ARSENAL";
   color: string;
 };
 
