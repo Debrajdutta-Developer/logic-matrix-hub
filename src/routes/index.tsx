@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "framer-motion";
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import ProjectGrid from "@/components/ProjectGrid";
 import QuantumConsole from "@/components/QuantumConsole";
 import { Github, Terminal, Shield, Cpu, Network, Fingerprint } from "lucide-react";
@@ -37,6 +37,10 @@ const FRAMEWORKS = [
 ];
 
 function Index() {
+  const [sessionId, setSessionId] = useState("00000000");
+  useEffect(() => {
+    setSessionId(Math.random().toString(16).slice(2, 10).toUpperCase());
+  }, []);
   return (
     <div className="relative min-h-screen text-foreground overflow-x-hidden">
       {/* nav */}
@@ -81,7 +85,7 @@ function Index() {
             transition={{ duration: 0.8 }}
             className="font-mono text-xs tracking-[0.3em] text-cyber-green mb-6"
           >
-            // SESSION_ID :: 0x{Math.random().toString(16).slice(2, 10).toUpperCase()} :: AUTHENTICATED
+            // SESSION_ID :: 0x{sessionId} :: AUTHENTICATED
           </motion.div>
 
           <motion.h1
