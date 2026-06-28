@@ -123,9 +123,8 @@ export const PROJECTS: Project[] = [
     category: "WebXR",
     description:
       "WebAR overlay projecting live SOC threat intelligence as holographic geo-pins on the operator's physical environment.",
-    live: "https://neon-ar-threatmap.vercel.app/",
     repo: `${GH}/neon-ar-threatmap`,
-    status: "LIVE",
+    status: "SIMULATED",
     color: "#4ade80",
   },
   {
@@ -135,9 +134,8 @@ export const PROJECTS: Project[] = [
     category: "WebXR",
     description:
       "Immersive VR command deck for incident responders — manipulate firewall topology and packet flows with hand-tracking.",
-    live: "https://vr-soc-deck.vercel.app/",
     repo: `${GH}/vr-soc-deck`,
-    status: "LIVE",
+    status: "SIMULATED",
     color: "#22d3ee",
   },
   {
@@ -147,9 +145,8 @@ export const PROJECTS: Project[] = [
     category: "WebXR",
     description:
       "AR-powered cryptographic badge scanner verifying SPIFFE IDs and DID credentials through the device camera in real time.",
-    live: "https://ar-identity-scanner.vercel.app/",
     repo: `${GH}/ar-identity-scanner`,
-    status: "LIVE",
+    status: "CLASSIFIED",
     color: "#e879f9",
   },
   {
@@ -159,9 +156,8 @@ export const PROJECTS: Project[] = [
     category: "WebXR",
     description:
       "Gamified VR training arena where red-teamers exploit a 3D Kubernetes cluster while blue-teamers patch in real time.",
-    live: "https://vr-pentest-arena.vercel.app/",
     repo: `${GH}/vr-pentest-arena`,
-    status: "LIVE",
+    status: "SIMULATED",
     color: "#4ade80",
   },
   {
@@ -171,9 +167,8 @@ export const PROJECTS: Project[] = [
     category: "Cybersecurity",
     description:
       "Real-time 3D visualization of mTLS handshakes, policy decisions, and east-west traffic inside an Istio service mesh.",
-    live: "https://zt-mesh-visualizer.vercel.app/",
     repo: `${GH}/zt-mesh-visualizer`,
-    status: "LIVE",
+    status: "SIMULATED",
     color: "#22d3ee",
   },
   {
@@ -195,9 +190,8 @@ export const PROJECTS: Project[] = [
     category: "Web App",
     description:
       "Lightweight self-hostable SIEM dashboard streaming OpenTelemetry logs through WebSocket pipelines.",
-    live: "https://siem-lite-console.vercel.app/",
     repo: `${GH}/siem-lite-console`,
-    status: "LIVE",
+    status: "CLASSIFIED",
     color: "#e879f9",
   },
   {
@@ -207,9 +201,8 @@ export const PROJECTS: Project[] = [
     category: "Cybersecurity",
     description:
       "Decentralized Identity wallet using Dilithium signatures for post-quantum credential issuance and verification.",
-    live: "https://quantum-did-wallet.vercel.app/",
     repo: `${GH}/quantum-did-wallet`,
-    status: "LIVE",
+    status: "SIMULATED",
     color: "#22d3ee",
   },
   {
@@ -219,9 +212,8 @@ export const PROJECTS: Project[] = [
     category: "WebXR",
     description:
       "Point your phone at any rack and overlay live BGP, VLAN, and CVE telemetry on physical infrastructure.",
-    live: "https://ar-network-inspector.vercel.app/",
     repo: `${GH}/ar-network-inspector`,
-    status: "LIVE",
+    status: "SIMULATED",
     color: "#4ade80",
   },
   {
@@ -231,9 +223,8 @@ export const PROJECTS: Project[] = [
     category: "WebXR",
     description:
       "VR deception lab spawning interactive honeypots inside a metaverse plane to lure and study live attackers.",
-    live: "https://honeyverse-vr.vercel.app/",
     repo: `${GH}/honeyverse-vr`,
-    status: "LIVE",
+    status: "CLASSIFIED",
     color: "#e879f9",
   },
   {
@@ -243,9 +234,8 @@ export const PROJECTS: Project[] = [
     category: "Web App",
     description:
       "Live CVE feed visualizer correlating NVD, GitHub advisories, and exploit-db with severity-weighted radar pulses.",
-    live: "https://cve-radar-pulse.vercel.app/",
     repo: `${GH}/cve-radar-pulse`,
-    status: "LIVE",
+    status: "SIMULATED",
     color: "#22d3ee",
   },
   {
@@ -255,9 +245,8 @@ export const PROJECTS: Project[] = [
     category: "Web App",
     description:
       "This very portfolio — a 3D constellation of cyber operations, identity research, and quantum-safe experiments.",
-    live: "https://debrajdutta-developer.github.io/",
     repo: `${GH}/debrajdutta-developer.github.io`,
-    status: "LIVE",
+    status: "SIMULATED",
     color: "#4ade80",
   },
 ];
