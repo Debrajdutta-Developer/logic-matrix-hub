@@ -100,7 +100,7 @@ export const PROJECTS: Project[] = [
     id: "passport-photo", name: "Passport Size Photo Studio", codename: "PSP-12",
     category: "Creative",
     description: "Browser-side passport photo generator — crop, color-correct, and export print-ready sheets without uploads.",
-    live: "https://pasport-size-photo-mu.vercel.app",
+    live: "https://pasport-size-photo.vercel.app",
     repo: `${GH}/pasport-size-photo`, status: "LIVE", cta: "OPEN_APP", color: MG,
   },
   {
