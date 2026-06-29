@@ -1,13 +1,14 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
 import { PROJECTS, type Project } from "@/lib/projects";
-import { ExternalLink, Github, Lock, Radio, Zap, Crosshair } from "lucide-react";
+import { ExternalLink, Github, Lock, Radio, Zap, Crosshair, Code2 } from "lucide-react";
 
 const statusIcon = {
   LIVE: Radio,
   CLASSIFIED: Lock,
   SIMULATED: Zap,
   ARSENAL: Crosshair,
+  SOURCE: Code2,
 };
 
 function Card({ project, index }: { project: Project; index: number }) {
@@ -66,7 +67,7 @@ function Card({ project, index }: { project: Project; index: number }) {
             style={{ color: project.color }}
           >
             <ExternalLink className="w-3.5 h-3.5" />
-            LIVE.exe
+            {project.cta ?? "LIVE.exe"}
           </a>
         )}
         <a
